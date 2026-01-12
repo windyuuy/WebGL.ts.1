@@ -1,0 +1,5 @@
+{
+	"typescript.tsdk": "node_modules\\typescript\\lib",
+	"editor.formatOnSave": true,
+	"as3mxml.sdk.framework": "d:\\IDESS\\LayaAir\\layaair202\\resources\\app\\extensions\\bowlerhatllc.vscode-nextgenas-0.11.1\\LayaAirSDK"
+}

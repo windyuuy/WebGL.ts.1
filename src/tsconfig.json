@@ -1,0 +1,55 @@
+{
+	"compilerOptions": {
+		"strictNullChecks": true,
+		// "outDir": "../dist/webgl/",
+		"outFile": "../dist/webgl/webgl.js",
+		"module": "None",
+		"target": "es6",
+		"lib": [
+			"es6",
+			"dom",
+			"es2015.promise",
+		],
+		"sourceMap": true,
+		// "noImplicitAny": true,
+		"allowJs": true,
+		"declaration": true,
+		"inlineSources": true,
+		"composite": true,
+		"rootDirs": [
+			"./",
+			"../samples"
+		]
+	},
+	"exclude": [
+		"node_modules"
+	],
+	"include": [
+		"./testlib/**/*.js",
+		"./testlib/**/*.ts",
+
+		"./relation/**/*.js",
+		"./relation/**/*.ts",
+
+		"./third/**/*.js",
+		"./third/**/*.ts",
+
+		"./mathlib/**/*.js",
+		"./mathlib/**/*.ts",
+
+		"./webgl/**/*.js",
+		"./webgl/**/*.ts",
+
+		"./gltfbase/**/*.js",
+		"./gltfbase/**/*.ts",
+
+		"./gltfloader/**/*.js",
+		"./gltfloader/**/*.ts",
+
+		"./renderlibs/**/*.js",
+		"./renderlibs/**/*.ts",
+
+		"../samples/*.js",
+		"../samples/*.ts",
+	]
+}

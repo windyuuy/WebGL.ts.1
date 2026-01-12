@@ -1,0 +1,37 @@
+namespace ogl {
+	export const TextureFormatConstant = {
+		AlphaFormat: 1021,
+		RGBFormat: 1022,
+		RGBAFormat: 1023,
+
+		RGB_S3TC_DXT1_Format: 33776,
+		RGBA_S3TC_DXT1_Format: 33777,
+		RGBA_S3TC_DXT3_Format: 33778,
+		RGBA_S3TC_DXT5_Format: 33779,
+		RGB_PVRTC_4BPPV1_Format: 35840,
+		RGB_PVRTC_2BPPV1_Format: 35841,
+		RGBA_PVRTC_4BPPV1_Format: 35842,
+		RGBA_PVRTC_2BPPV1_Format: 35843,
+		SRGB_S3TC_DXT1_Format: 35916,
+		SRGB_ALPHA_S3TC_DXT1_Format: 35917,
+		SRGB_ALPHA_S3TC_DXT3_Format: 35918,
+		SRGB_ALPHA_S3TC_DXT5_Format: 35919,
+
+		RGB_ETC1_Format: 36196,
+		RGB_ETC2_Format: 37496,
+		RGBA_ASTC_4x4_Format: 37808,
+		RGBA_ASTC_5x4_Format: 37809,
+		RGBA_ASTC_5x5_Format: 37810,
+		RGBA_ASTC_6x5_Format: 37811,
+		RGBA_ASTC_6x6_Format: 37812,
+		RGBA_ASTC_8x5_Format: 37813,
+		RGBA_ASTC_8x6_Format: 37814,
+		RGBA_ASTC_8x8_Format: 37815,
+		RGBA_ASTC_10x5_Format: 37816,
+		RGBA_ASTC_10x6_Format: 37817,
+		RGBA_ASTC_10x8_Format: 37818,
+		RGBA_ASTC_10x10_Format: 37819,
+		RGBA_ASTC_12x10_Format: 37820,
+		RGBA_ASTC_12x12_Format: 37821,
+	}
+}

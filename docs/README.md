@@ -1,0 +1,40 @@
+# WebGL.ts
+开发计划:
+- [✔] 支持空间线性数学库
+- [✔] 支持网格
+- [✔] 支持自定义Shader-Language编译器
+- [✔] 支持Texture
+- [✔] 支持DepthTexture
+- [✔] 支持CubeTexture
+- [✔] 支持RenderTexture
+- [✔] 支持VideoTexture
+- [✔] 支持CompressedTexture
+    - [✔] 支持KTX
+    - [✔] 支持DSS
+    - [✔] 支持PVR
+- [✔] 支持Blinn-Phong
+- [✔] 支持PBR
+- [✔] 支持GPU Instancing
+- [✔] 支持离屏渲染
+- [✔] 支持抗锯齿
+- [✔] 支持裁剪
+- [✔] 支持深度阴影
+- [✔] 支持网格合并渲染测试
+- [✔] 支持GLTF
+    - [✔] 支持BufferView
+    - [✔] 支持Camera
+    - [✔] 支持Transform层级
+    - [✔] 支持Mesh
+    - [✔] 支持Texture
+    - [✔] 支持Material
+    - [✔] 支持Skin
+    - [✔] 支持Scene
+- [✔] 支持SSAO
+- [ ] 支持WebGLTransformFeedback
+- [ ] 支持并行计算管线
+- [ ] 支持文本
+- [ ] 支持骨骼动画
+- [ ] 支持编辑器
+- [ ] 支持空间音效
+- [ ] 支持粒子
+- [ ] 支持FBX

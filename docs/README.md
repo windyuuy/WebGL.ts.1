@@ -1,35 +1,36 @@
 # WebGL.ts
 开发计划:
-- [✔] 支持空间线性数学库
-- [✔] 支持网格
-- [✔] 支持自定义Shader-Language编译器
-- [✔] 支持Texture
-- [✔] 支持DepthTexture
-- [✔] 支持CubeTexture
-- [✔] 支持RenderTexture
-- [✔] 支持VideoTexture
-- [✔] 支持CompressedTexture
-    - [✔] 支持KTX
-    - [✔] 支持DSS
-    - [✔] 支持PVR
-- [✔] 支持Blinn-Phong
-- [✔] 支持PBR
-- [✔] 支持GPU Instancing
-- [✔] 支持离屏渲染
-- [✔] 支持抗锯齿
-- [✔] 支持裁剪
-- [✔] 支持深度阴影
-- [✔] 支持网格合并渲染测试
-- [✔] 支持GLTF
-    - [✔] 支持BufferView
-    - [✔] 支持Camera
-    - [✔] 支持Transform层级
-    - [✔] 支持Mesh
-    - [✔] 支持Texture
-    - [✔] 支持Material
-    - [✔] 支持Skin
-    - [✔] 支持Scene
-- [✔] 支持SSAO
+
+- [x] 支持空间线性数学库
+- [x] 支持网格
+- [x] 支持自定义Shader-Language编译器
+- [x] 支持Texture
+- [x] 支持DepthTexture
+- [x] 支持CubeTexture
+- [x] 支持RenderTexture
+- [x] 支持VideoTexture
+- [x] 支持CompressedTexture
+    - [x] 支持KTX
+    - [x] 支持DSS
+    - [x] 支持PVR
+- [x] 支持Blinn-Phong
+- [x] 支持PBR
+- [x] 支持GPU Instancing
+- [x] 支持离屏渲染
+- [x] 支持抗锯齿
+- [x] 支持裁剪
+- [x] 支持深度阴影
+- [x] 支持网格合并渲染测试
+- [x] 支持GLTF
+    - [x] 支持BufferView
+    - [x] 支持Camera
+    - [x] 支持Transform层级
+    - [x] 支持Mesh
+    - [x] 支持Texture
+    - [x] 支持Material
+    - [x] 支持Skin
+    - [x] 支持Scene
+- [x] 支持SSAO
 - [ ] 支持WebGLTransformFeedback
 - [ ] 支持并行计算管线
 - [ ] 支持文本
